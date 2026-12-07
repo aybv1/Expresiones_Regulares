@@ -1,0 +1,10 @@
+import re
+
+"""Reemplaza texto que coincide con un patron.
+"""
+
+texto = "Juan tiene 25 años"
+
+nuevo = re.sub(r'\d+', '30', texto)
+
+print(nuevo)
