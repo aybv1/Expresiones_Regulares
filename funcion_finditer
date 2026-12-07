@@ -1,0 +1,8 @@
+import re
+
+"Devuelve un iterador con información de cada coincidencia. """
+
+texto = "abc123xyz456"
+
+for coincidencia in re.finditer(r'\d+', texto):
+    print(coincidencia.group(), coincidencia.start())
